@@ -13,4 +13,4 @@ jobs:
         run: |
           echo "Memeriksa kelengkapan berkas proyek..."
           ls -la
-          echo "Pengujian berhasil tanpa error!
+          echo "Pengujian berhasil tanpa error!"
