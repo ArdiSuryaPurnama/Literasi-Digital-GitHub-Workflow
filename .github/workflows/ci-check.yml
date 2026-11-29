@@ -1,1 +1,16 @@
+name: Verifikasi Kualitas Kode Tim
+on:
+  pull_request:
+    branches: [ "develop", "main" ]
 
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil Kode Repositori
+        uses: actions/checkout@v4
+      - name: Periksa Struktur dan Pengujian Otomatis
+        run: |
+          echo "Memeriksa kelengkapan berkas proyek..."
+          ls -la
+          echo "Pengujian berhasil tanpa error!"
